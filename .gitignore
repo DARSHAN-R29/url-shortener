@@ -1,0 +1,28 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Secrets — never commit
+application-local.properties
+application-prod.properties
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+*.jar
+*.war
+*.ear
